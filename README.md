@@ -14,7 +14,6 @@ Aspiring Software Engineer • AI/ML • Full Stack Development • Competitive 
 - Passionate about **Software Engineering, AI/ML, Backend Development & Problem Solving**
 - Currently learning **System Design, Operating Systems, Computer Networks & Advanced DSA**
 - Active Hackathon Participant
-- Solved **140+ DSA problems**
 - Aspiring Software Engineer
 
 ---
@@ -118,8 +117,8 @@ Aspiring Software Engineer • AI/ML • Full Stack Development • Competitive 
 # Competitive Programming
 
 - **LeetCode:** Rating **1490**
-- **CodeChef:** **2★ (1506)**
-- Solved **150+ DSA Problems**
+- **CodeChef:** **2★ (1531)**
+- Solved **175+ DSA Problems**
 
 ---
 
