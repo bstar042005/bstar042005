@@ -118,7 +118,7 @@ Aspiring Software Engineer • AI/ML • Full Stack Development • Competitive 
 
 - **LeetCode:** Rating **1490**
 - **CodeChef:** **2★ (1531)**
-- Solved **175+ DSA Problems**
+- Solved **350+ DSA Problems**
 
 ---
 
