@@ -63,7 +63,7 @@ A screenless fitness coach that corrects your form through vibration. Built for 
 <tr>
 <td colspan="2" valign="top">
 
-### 🛡️ [TrustBreaker AI](https://github.com/bstar042005/TrustBreaker) &nbsp;`🚧 in progress`
+### 🛡️ [TrustBreaker AI](https://github.com/bstar042005/TrustBreaker)
 Red-teams GenAI models, verifies their answers independently and records reproducible failures.
 
 `Flask` `Gemini` `Llama` `SymPy` `MongoDB`
@@ -104,9 +104,8 @@ Red-teams GenAI models, verifies their answers independently and records reprodu
 
 <div align="center">
 
-![LeetCode](https://img.shields.io/badge/LeetCode-1490-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)
-![CodeChef](https://img.shields.io/badge/CodeChef-2%E2%98%85_1531-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
-![DSA](https://img.shields.io/badge/DSA_Solved-350%2B-3FB884?style=for-the-badge)
+![CodeChef 3 star, 1631](https://img.shields.io/badge/CodeChef-3%E2%98%85_1631-5B4638?style=for-the-badge&logo=codechef&logoColor=white)
+![DSA](https://img.shields.io/badge/DSA_Solved-650%2B-3FB884?style=for-the-badge)
 
 </div>
 
