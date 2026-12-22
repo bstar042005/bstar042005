@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.png" alt="Bhavya Vaish, Computer Science student and developer" width="100%" />
+<img src="./banner%20(1).png" alt="Bhavya Vaish, Computer Science student and developer" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=3FB884&center=true&vCenter=true&width=640&height=45&lines=CSE+Undergraduate+%40+IIITDM+Jabalpur;I+build+AI%2FML+and+full-stack+products;Competitive+programmer+%7C+Hackathon+builder" alt="Typing introduction" />
 
